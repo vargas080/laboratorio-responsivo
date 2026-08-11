@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Página Responsive - Identidad Corporativa</title>
+ 
+</head>
+<body>
+
+    <header class="cabecera">
+        <div class="contenedor cabecera-interior">
+            <a href="/" class="logo">CorporaciónTech</a>
+            
+            <!-- Checkbox oculto para controlar la apertura del menú móvil sin JS -->
+            <input type="checkbox" id="toggle-menu" class="toggle-menu-input">
+            
+            <!-- Botón hamburguesa (Label vinculado al checkbox) -->
+            <label for="toggle-menu" class="hamburguesa" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Menú de navegación responsive con opciones originales, nuevas y submenú -->
+            <nav class="nav-mobile">
+                <a href="#">Inicio</a>
+                <a href="#">Productos</a>
+                <!-- Opción nueva 1 -->
+                <a href="#">Servicios</a>
+                <!-- Opción con Submenú responsive (Parte 2) -->
+                <div class="dropdown">
+                    <a href="#">Soluciones ▾</a>
+                    <div class="submenu">
+                        <a href="#">Desarrollo Web</a>
+                        <a href="#">Apps Móviles</a>
+                        <a href="#">Cloud Computing</a>
+                    </div>
+                </div>
+                <!-- Opción nueva 2 -->
+                <a href="#">Portafolio</a>
+                <a href="#">Blog</a>
+                <a href="#">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Innovación y Diseño Responsive</h1>
+        <p>Soluciones tecnológicas escalables diseñadas para ofrecer experiencias óptimas en cualquier dispositivo.</p>
+        <a href="#" class="btn-hero">Conoce más</a>
+    </section>
+
+    <section class="seccion">
+        <div class="contenedor">
+            <div class="seccion-titulo">
+                <h2>Nuestros Pilares</h2>
+                <p>Todo lo que tu empresa necesita en un solo lugar</p>
+            </div>
+            <div class="grid">
+                <article class="tarjeta">
+                    <h3>🎨 Diseño UI/UX</h3>
+                    <p>Interfaces atractivas y centradas en el usuario final para plataformas web y móviles.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>⚡ Alto Rendimiento</h3>
+                    <p>Optimización de velocidad y tiempos de carga para garantizar la mejor experiencia.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>📱 Mobile First</h3>
+                    <p>Enfoque de diseño orientado primero a dispositivos móviles y escalado fluido a escritorio.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pie">
+        <p>&copy; 2026 CorporaciónTech. Hecho con HTML y CSS puro. <a href="#">Política de privacidad</a></p>
+    </footer>
+
+</body>
+</html>
